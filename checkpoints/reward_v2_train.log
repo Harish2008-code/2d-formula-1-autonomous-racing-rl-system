@@ -1,0 +1,28 @@
+Loaded 21 training circuits (105 Verstappen laps). Held-out test circuit 'yas_marina' is strictly isolated.
+
+=== Training Flagship Agent: Expert-Guided PPO (105 Training Laps + PPO RL) ===
+[Expert Reference Warm-Start] Collected 286,324 sensor-action transitions from 105 Verstappen training laps in 42.7s
+  [Warm-Start Epoch 01/32] SmoothL1 Loss = 0.14585
+  [Warm-Start Epoch 07/32] SmoothL1 Loss = 0.11262
+  [Warm-Start Epoch 14/32] SmoothL1 Loss = 0.10486
+  [Warm-Start Epoch 21/32] SmoothL1 Loss = 0.09852
+  [Warm-Start Epoch 28/32] SmoothL1 Loss = 0.09404
+  [Warm-Start Epoch 32/32] SmoothL1 Loss = 0.09271
+[reward_v2_ppo Init Eval (21 Train Circuits)] Comp= 14.3% | Prog= 42.1% | Pace= 94.2% of VER | Reward= 1004.2
+[reward_v2_ppo Upd 010/150 |  40,960 steps |  2926 sps] Eval21 Comp= 14.3% | Prog= 42.1% | Pace= 94.2% | VLoss=128.75
+[reward_v2_ppo Upd 020/150 |  81,920 steps |  2398 sps] Eval21 Comp= 23.8% | Prog= 49.8% | Pace= 96.2% | VLoss=49.53
+[reward_v2_ppo Upd 030/150 | 122,880 steps |  2472 sps] Eval21 Comp= 23.8% | Prog= 49.8% | Pace= 96.2% | VLoss=72.00
+[reward_v2_ppo Upd 040/150 | 163,840 steps |  2386 sps] Eval21 Comp= 71.4% | Prog= 84.0% | Pace= 95.3% | VLoss=39.96
+[reward_v2_ppo Upd 050/150 | 204,800 steps |  2525 sps] Eval21 Comp= 71.4% | Prog= 84.0% | Pace= 95.3% | VLoss=49.81
+[reward_v2_ppo Upd 060/150 | 245,760 steps |  2443 sps] Eval21 Comp=100.0% | Prog=100.0% | Pace= 98.3% | VLoss=24.36
+[reward_v2_ppo Upd 070/150 | 286,720 steps |  2549 sps] Eval21 Comp=100.0% | Prog=100.0% | Pace= 98.3% | VLoss=71.32
+[reward_v2_ppo Upd 080/150 | 327,680 steps |  2489 sps] Eval21 Comp=100.0% | Prog=100.0% | Pace= 98.8% | VLoss=77.86
+[reward_v2_ppo Upd 090/150 | 368,640 steps |  2566 sps] Eval21 Comp=100.0% | Prog=100.0% | Pace= 98.8% | VLoss=41.82
+[reward_v2_ppo Upd 100/150 | 409,600 steps |  2526 sps] Eval21 Comp= 81.0% | Prog= 92.2% | Pace=101.0% | VLoss=52.81
+[reward_v2_ppo Upd 110/150 | 450,560 steps |  2584 sps] Eval21 Comp= 81.0% | Prog= 92.2% | Pace=101.0% | VLoss=55.15
+[reward_v2_ppo Upd 120/150 | 491,520 steps |  2541 sps] Eval21 Comp=100.0% | Prog=100.0% | Pace=101.0% | VLoss=113.43
+[reward_v2_ppo Upd 130/150 | 532,480 steps |  2497 sps] Eval21 Comp=100.0% | Prog=100.0% | Pace=101.5% | VLoss=22.73
+[reward_v2_ppo Upd 140/150 | 573,440 steps |  2470 sps] Eval21 Comp= 95.2% | Prog= 97.6% | Pace=101.4% | VLoss=41.13
+[reward_v2_ppo Upd 150/150 | 614,400 steps |  2455 sps] Eval21 Comp= 90.5% | Prog= 95.2% | Pace=102.5% | VLoss=51.65
+
+All checkpoints and training logs saved to: checkpoints/

@@ -1,0 +1,23 @@
+Loaded 21 training circuits (105 Verstappen laps). Held-out test circuit 'yas_marina' is strictly isolated.
+
+=== Fine-Tuning Flagship Agent: continued PPO from existing checkpoint ===
+[Fine-Tune] Initialised actor+critic from expert_guided_ppo_best.pt (trained for 614400 steps)
+[Fine-Tune] Exploration log_std set to -2.30
+[reward_v3_finetune Init Eval (21 Train Circuits)] Comp=100.0% | Prog=100.0% | Pace=103.3% of VER | Reward= 2659.2
+[reward_v3_finetune Upd 010/150 |  40,960 steps |   818 sps] Eval21 Comp= 95.2% | Prog= 97.6% | Pace=103.6% | VLoss=27.27
+[reward_v3_finetune Upd 020/150 |  81,920 steps |   574 sps] Eval21 Comp= 90.5% | Prog= 93.9% | Pace=103.6% | VLoss=116.56
+[reward_v3_finetune Upd 030/150 | 122,880 steps |   742 sps] Eval21 Comp= 95.2% | Prog= 97.6% | Pace=104.1% | VLoss=61.92
+[reward_v3_finetune Upd 040/150 | 163,840 steps |   870 sps] Eval21 Comp=100.0% | Prog=100.0% | Pace=103.8% | VLoss=107.65
+[reward_v3_finetune Upd 050/150 | 204,800 steps |   973 sps] Eval21 Comp= 95.2% | Prog= 97.6% | Pace=104.4% | VLoss=76.76
+[reward_v3_finetune Upd 060/150 | 245,760 steps |  1055 sps] Eval21 Comp= 95.2% | Prog= 98.7% | Pace=104.1% | VLoss=86.20
+[reward_v3_finetune Upd 070/150 | 286,720 steps |  1124 sps] Eval21 Comp= 95.2% | Prog= 99.1% | Pace=104.0% | VLoss=68.20
+[reward_v3_finetune Upd 080/150 | 327,680 steps |  1181 sps] Eval21 Comp=100.0% | Prog=100.0% | Pace=104.3% | VLoss=43.24
+[reward_v3_finetune Upd 090/150 | 368,640 steps |  1229 sps] Eval21 Comp= 95.2% | Prog= 99.1% | Pace=104.4% | VLoss=70.95
+[reward_v3_finetune Upd 100/150 | 409,600 steps |  1272 sps] Eval21 Comp=100.0% | Prog=100.0% | Pace=104.6% | VLoss=48.16
+[reward_v3_finetune Upd 110/150 | 450,560 steps |  1309 sps] Eval21 Comp=100.0% | Prog=100.0% | Pace=104.1% | VLoss=74.67
+[reward_v3_finetune Upd 120/150 | 491,520 steps |  1342 sps] Eval21 Comp= 95.2% | Prog= 99.1% | Pace=104.2% | VLoss=66.29
+[reward_v3_finetune Upd 130/150 | 532,480 steps |  1372 sps] Eval21 Comp= 90.5% | Prog= 94.6% | Pace=104.8% | VLoss=77.33
+[reward_v3_finetune Upd 140/150 | 573,440 steps |  1400 sps] Eval21 Comp= 85.7% | Prog= 89.0% | Pace=103.7% | VLoss=30.75
+[reward_v3_finetune Upd 150/150 | 614,400 steps |  1424 sps] Eval21 Comp=100.0% | Prog=100.0% | Pace=104.1% | VLoss=96.66
+
+All checkpoints and training logs saved to: checkpoints/

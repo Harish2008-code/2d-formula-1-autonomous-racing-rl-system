@@ -1,0 +1,18 @@
+# Virtual environment & caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Tool / editor folders
+.claude/
+.freebuff/
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Local report (not for GitHub)
+f1-rl-model-result.docx

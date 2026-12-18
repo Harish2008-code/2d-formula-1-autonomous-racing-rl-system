@@ -1,0 +1,113 @@
+{
+  "round_number": 14,
+  "circuit_id": "monza",
+  "gp_name": "Italian Grand Prix",
+  "circuit_name": "Autodromo Nazionale Monza",
+  "country": "Italy",
+  "official_length_m": 5793.0,
+  "computed_length_m": 5779.088461800261,
+  "raceline_length_m": 5749.819849104888,
+  "track_width_m": 13.5,
+  "is_test": false,
+  "num_stations": 2869,
+  "ds_m": 2.0143215272918304,
+  "sector_1_end_s": 1903.2451638684731,
+  "sector_2_end_s": 3717.0075707187702,
+  "best_lap_s": 85.24,
+  "mean_top5_lap_s": 85.39059999999999,
+  "std_top5_lap_s": 0.07932111950798693,
+  "fastest_5_laps": [
+    {
+      "lap_number": 33,
+      "lap_duration_s": 85.24,
+      "sector_1_s": 28.057,
+      "sector_2_s": 29.201,
+      "sector_3_s": 27.982
+    },
+    {
+      "lap_number": 30,
+      "lap_duration_s": 85.398,
+      "sector_1_s": 28.15,
+      "sector_2_s": 29.213,
+      "sector_3_s": 28.035
+    },
+    {
+      "lap_number": 32,
+      "lap_duration_s": 85.41,
+      "sector_1_s": 28.151,
+      "sector_2_s": 29.284,
+      "sector_3_s": 27.975
+    },
+    {
+      "lap_number": 28,
+      "lap_duration_s": 85.434,
+      "sector_1_s": 28.158,
+      "sector_2_s": 29.202,
+      "sector_3_s": 28.074
+    },
+    {
+      "lap_number": 29,
+      "lap_duration_s": 85.471,
+      "sector_1_s": 28.149,
+      "sector_2_s": 29.369,
+      "sector_3_s": 27.953
+    }
+  ],
+  "corners": [
+    {
+      "number": 1,
+      "x": -84.96035629707289,
+      "y": -365.64109850807796
+    },
+    {
+      "number": 2,
+      "x": -120.64896274420529,
+      "y": -326.31934158049665
+    },
+    {
+      "number": 3,
+      "x": -608.9822204562221,
+      "y": -292.917812830869
+    },
+    {
+      "number": 4,
+      "x": -794.504142737192,
+      "y": 312.92380798716806
+    },
+    {
+      "number": 5,
+      "x": -836.4000529214773,
+      "y": 341.60315206722277
+    },
+    {
+      "number": 6,
+      "x": -935.0473819034207,
+      "y": 676.6789730005364
+    },
+    {
+      "number": 7,
+      "x": -633.3103966453688,
+      "y": 745.0157393738756
+    },
+    {
+      "number": 8,
+      "x": 85.2537409679189,
+      "y": -36.302663119507855
+    },
+    {
+      "number": 9,
+      "x": 175.6969970718174,
+      "y": -36.91019199899786
+    },
+    {
+      "number": 10,
+      "x": 262.44702178688703,
+      "y": -88.33845197129531
+    },
+    {
+      "number": 11,
+      "x": 1300.6369447493153,
+      "y": -192.79563028434808
+    }
+  ]
+}

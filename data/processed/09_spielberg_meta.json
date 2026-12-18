@@ -1,0 +1,108 @@
+{
+  "round_number": 9,
+  "circuit_id": "spielberg",
+  "gp_name": "Austrian Grand Prix",
+  "circuit_name": "Red Bull Ring",
+  "country": "Austria",
+  "official_length_m": 4318.0,
+  "computed_length_m": 4310.196383279531,
+  "raceline_length_m": 4279.206907429178,
+  "track_width_m": 14.0,
+  "is_test": false,
+  "num_stations": 2134,
+  "ds_m": 2.019773375482442,
+  "sector_1_end_s": 1216.831262962581,
+  "sector_2_end_s": 2901.6238737012372,
+  "best_lap_s": 67.012,
+  "mean_top5_lap_s": 67.984,
+  "std_top5_lap_s": 0.48777412805518877,
+  "fastest_5_laps": [
+    {
+      "lap_number": 71,
+      "lap_duration_s": 67.012,
+      "sector_1_s": 17.04,
+      "sector_2_s": 29.896,
+      "sector_3_s": 20.076
+    },
+    {
+      "lap_number": 51,
+      "lap_duration_s": 68.15,
+      "sector_1_s": 17.267,
+      "sector_2_s": 30.365,
+      "sector_3_s": 20.518
+    },
+    {
+      "lap_number": 53,
+      "lap_duration_s": 68.235,
+      "sector_1_s": 17.273,
+      "sector_2_s": 30.481,
+      "sector_3_s": 20.481
+    },
+    {
+      "lap_number": 54,
+      "lap_duration_s": 68.25,
+      "sector_1_s": 17.302,
+      "sector_2_s": 30.491,
+      "sector_3_s": 20.457
+    },
+    {
+      "lap_number": 55,
+      "lap_duration_s": 68.273,
+      "sector_1_s": 17.272,
+      "sector_2_s": 30.556,
+      "sector_3_s": 20.445
+    }
+  ],
+  "corners": [
+    {
+      "number": 1,
+      "x": -52.4305303231813,
+      "y": -446.19789668878644
+    },
+    {
+      "number": 2,
+      "x": -386.92549405608776,
+      "y": 90.70172448607164
+    },
+    {
+      "number": 3,
+      "x": -580.3322877799558,
+      "y": 311.57266995564083
+    },
+    {
+      "number": 4,
+      "x": 215.23808550611736,
+      "y": 248.85725708291628
+    },
+    {
+      "number": 5,
+      "x": 96.73986417065782,
+      "y": 123.57744587283342
+    },
+    {
+      "number": 6,
+      "x": -218.8786595270892,
+      "y": 104.1003319327699
+    },
+    {
+      "number": 7,
+      "x": -78.57571783358897,
+      "y": -140.45039363594518
+    },
+    {
+      "number": 8,
+      "x": 84.80818239433071,
+      "y": -28.006331243755962
+    },
+    {
+      "number": 9,
+      "x": 613.7619709214295,
+      "y": -28.42928589616355
+    },
+    {
+      "number": 10,
+      "x": 669.9685636728591,
+      "y": -204.1644747765537
+    }
+  ]
+}
